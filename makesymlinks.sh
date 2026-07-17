@@ -11,7 +11,7 @@
 
 dir=~/dotfiles                    # dotfiles directory
 olddir=~/dotfiles_old             # old dotfiles backup directory
-files="bash_aliases bash_profile bashrc tmux.conf"    # list of files/folders to symlink in homedir
+files="bash_aliases bash_profile bashrc tmux.conf vimrc"    # list of files/folders to symlink in homedir
 
 ##########
 
